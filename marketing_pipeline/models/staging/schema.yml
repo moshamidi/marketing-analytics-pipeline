@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_ad_spend
+    description: "Cleaned ad spend data from Google Ads and Facebook Ads"
+    columns:
+      - name: date
+        tests:
+          - not_null
+      - name: channel
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['google_ads', 'facebook_ads']
+
+  - name: stg_campaigns
+    description: "Cleaned campaign metadata"
+    columns:
+      - name: campaign_id
+        tests:
+          - unique
+          - not_null
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['active', 'paused']
+
+  - name: stg_conversions
+    description: "Cleaned conversion events from all channels"
+    columns:
+      - name: conversion_id
+        tests:
+          - unique
+          - not_null
+      - name: conversion_type
+        tests:
+          - accepted_values:
+              values: ['purchase', 'signup', 'lead', 'add_to_cart']

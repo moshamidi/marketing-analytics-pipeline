@@ -1,0 +1,29 @@
+[0m03:13:25.614599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271696D1160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002716AA3BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002716AA3BB10>]}
+
+
+============================== 03:13:25.620978 | 01bd81f8-1c5d-44c7-b516-80a031f6bb76 ==============================
+[0m03:13:25.620978 [info ] [MainThread]: Running with dbt=1.11.4
+[0m03:13:25.622037 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\musta\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init marketing_pipeline', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m03:13:25.657802 [debug] [MainThread]: Starter project path: C:\Users\musta\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m03:13:25.687610 [info ] [MainThread]: 
+Your new dbt project "marketing_pipeline" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m03:13:25.688879 [info ] [MainThread]: Setting up your profile.
+[0m03:19:12.971267 [info ] [MainThread]: Profile marketing_pipeline written to C:\Users\musta\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m03:19:12.973695 [debug] [MainThread]: Command `dbt init` succeeded at 03:19:12.973466 after 347.50 seconds
+[0m03:19:12.974162 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002710797A780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027107A443B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027107A4C380>]}
+[0m03:19:12.974837 [debug] [MainThread]: Flushing usage events
+[0m03:19:14.167059 [debug] [MainThread]: An error was encountered while trying to flush usage events
